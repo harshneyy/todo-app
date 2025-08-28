@@ -1,0 +1,52 @@
+/* src/App.css */
+.App {
+  max-width: 600px; margin: 50px auto; text-align: center;
+}
+.input-area {
+  margin-bottom: 20px;
+}
+input {
+  padding: 10px; width: 70%; font-size: 16px;
+}
+button {
+  padding: 10px; font-size: 16px; cursor: pointer;
+}
+.todo-item {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 10px; border-bottom: 1px solid #ddd;
+}
+.todo-item p {
+  cursor: pointer; margin: 0;
+}
+.todo-item.completed p {
+  text-decoration: line-through; color: #888;
+}
+.delete-btn {
+  background-color: #ff4d4d; color: white; border: none; border-radius: 50%;
+  width: 25px; height: 25px;
+}
+
+nav {
+    padding: 1rem;
+    background-color: #f4f4f4;
+    text-align: center;
+}
+nav a {
+    margin: 0 1rem;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+form {
+    max-width: 400px;
+    margin: 2rem auto;
+    padding: 2rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+form input {
+    display: block;
+    width: 100%;
+    margin-bottom: 1rem;
+    box-sizing: border-box; /* Important */
+}
